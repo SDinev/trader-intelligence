@@ -1,5 +1,6 @@
 # Trader Intelligence Brief Archive
 
+- [2026-11-29 — Afternoon Edition](briefs/2026-11-29-afternoon.md)
 - [2026-11-28 — Morning Edition](briefs/2026-11-28-morning.md)
 - [2026-11-28 — Afternoon Edition](briefs/2026-11-28-afternoon.md)
 - [2026-11-27 — Morning Edition](briefs/2026-11-27-morning.md)
