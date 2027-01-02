@@ -1,5 +1,6 @@
 # Trader Intelligence Brief Archive
 
+- [2027-01-02 — Afternoon Edition](briefs/2027-01-02-afternoon.md)
 - [2027-01-01 — Afternoon Edition](briefs/2027-01-01-afternoon.md)
 - [2026-12-31 — Afternoon Edition](briefs/2026-12-31-afternoon.md)
 - [2026-12-30 — Afternoon Edition](briefs/2026-12-30-afternoon.md)
